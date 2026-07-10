@@ -3,7 +3,6 @@
 Vardhaman College of Engineering, 2025–26
 
 **Authors:** G. Sadhwika | P. Arun Reddy | S. Meghana  
-**Supervisor:** Dr. G. S. Prasada Reddy
 
 ---
 
